@@ -1,6 +1,6 @@
 {
- "generato": "2026-11-27T08:36:17+00:00",
- "corrente": "va-jezze",
+ "generato": "2026-12-04T08:38:34+00:00",
+ "corrente": "vaishlach",
  "libri": [
   {
    "slug": "sefer-bereshit-genesi",
@@ -7674,6 +7674,16 @@
    "anno_ebraico": 5787,
    "autore": "Rav Marco Del Monte",
    "url": "https://www.comunitaebraicabologna.it/it/shabbat/commento-della-parasha/sefer-bereshit-genesi/va-jezze/3863-vayetze-21-novembre-2026",
+   "testo": true
+  },
+  {
+   "id": 3865,
+   "parasha": "vaishlach",
+   "titolo": "Vayishlach' (28 novembre 2026)",
+   "data": "2026-11-28",
+   "anno_ebraico": 5787,
+   "autore": "Rav Marco Del Monte",
+   "url": "https://www.comunitaebraicabologna.it/it/shabbat/commento-della-parasha/sefer-bereshit-genesi/vaishlach/3865-vayishlach-28-novembre-2026",
    "testo": true
   }
  ]
