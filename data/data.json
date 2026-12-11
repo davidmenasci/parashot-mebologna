@@ -1,6 +1,6 @@
 {
- "generato": "2026-12-04T08:38:34+00:00",
- "corrente": "vaishlach",
+ "generato": "2026-12-11T09:03:37+00:00",
+ "corrente": "vayeshev",
  "libri": [
   {
    "slug": "sefer-bereshit-genesi",
@@ -7684,6 +7684,16 @@
    "anno_ebraico": 5787,
    "autore": "Rav Marco Del Monte",
    "url": "https://www.comunitaebraicabologna.it/it/shabbat/commento-della-parasha/sefer-bereshit-genesi/vaishlach/3865-vayishlach-28-novembre-2026",
+   "testo": true
+  },
+  {
+   "id": 3867,
+   "parasha": "vayeshev",
+   "titolo": "Vayeshev (5 dicembre 2026)",
+   "data": "2026-12-05",
+   "anno_ebraico": 5787,
+   "autore": "Rav Marco Del Monte",
+   "url": "https://www.comunitaebraicabologna.it/it/shabbat/commento-della-parasha/sefer-bereshit-genesi/vayeshev/3867-vayeshev-5-dicembre-2026",
    "testo": true
   }
  ]
