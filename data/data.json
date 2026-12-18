@@ -1,6 +1,6 @@
 {
- "generato": "2026-12-11T09:03:37+00:00",
- "corrente": "vayeshev",
+ "generato": "2026-12-18T13:51:14+00:00",
+ "corrente": "vaiggash",
  "libri": [
   {
    "slug": "sefer-bereshit-genesi",
@@ -7694,6 +7694,26 @@
    "anno_ebraico": 5787,
    "autore": "Rav Marco Del Monte",
    "url": "https://www.comunitaebraicabologna.it/it/shabbat/commento-della-parasha/sefer-bereshit-genesi/vayeshev/3867-vayeshev-5-dicembre-2026",
+   "testo": true
+  },
+  {
+   "id": 3869,
+   "parasha": "mikketz",
+   "titolo": "Mikketz (12 dicembre 2026)",
+   "data": "2026-12-12",
+   "anno_ebraico": 5787,
+   "autore": "Rav Marco Del Monte",
+   "url": "https://www.comunitaebraicabologna.it/it/shabbat/commento-della-parasha/sefer-bereshit-genesi/mikketz/3869-mikketz-12-dicembre-2026",
+   "testo": true
+  },
+  {
+   "id": 3871,
+   "parasha": "vaiggash",
+   "titolo": "Vaiggash (19 dicembre 2026)",
+   "data": "2026-12-19",
+   "anno_ebraico": 5787,
+   "autore": "Rav Marco Del Monte",
+   "url": "https://www.comunitaebraicabologna.it/it/shabbat/commento-della-parasha/sefer-bereshit-genesi/vaiggash/3871-vaiggash-19-dicembre-2026",
    "testo": true
   }
  ]
